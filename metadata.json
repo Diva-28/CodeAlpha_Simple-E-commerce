@@ -1,0 +1,7 @@
+{
+  "name": "Zenith - Modern E-Commerce Experience",
+  "description": "A high-end, AI-powered e-commerce platform featuring product listings, real-time cart management, secure checkout, and a Gemini-powered shopping assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
